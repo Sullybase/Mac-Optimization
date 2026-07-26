@@ -26,7 +26,6 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 
 - [Latest](https://github.com/mangerlahn/Latest) — Non-App Store app updater
 - [LaunchOS](https://launchosapp.com) — The removed app launchpad that Spotlight replaced
-- [Launchy](https://apps.apple.com/us/app/launchy-app-launcher/id6739782043) — App/folder launch wheel at mouse
 - [Nightshift](https://yep.github.io/Nightshift/) — Safari dark mode extension
 - [Numi](https://numi.app/) — Simple calculator
 - [PDFgear: PDF Editor & Reader](https://www.pdfgear.com/) — PDF editor, iOS too
