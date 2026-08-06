@@ -50,6 +50,7 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 - [VLC](https://www.videolan.org/vlc/) — Media player
 - [Battery](https://github.com/actuallymentor/battery) - Battery limiter
 - [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) - Prevents display from turning off
+- HyperKey - Useful
 
 ## Coding
 
