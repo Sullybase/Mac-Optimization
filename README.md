@@ -6,6 +6,11 @@ My Mac apps I use for productivity and more
 
 This is a curated selection of Mac apps. All are free, and most are open source on GitHub. I use these on macOS 26.
 
+## Favorate
+
+- [Raycast](https://www.raycast.com/) — Spotlight replacement that is awsome
+
+
 ## General
 
 - [Aerial](https://github.com/JohnCoates/Aerial) — Custom animated wallpaper and screen saver
@@ -21,16 +26,14 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 - [Proton Pass, Mail & VPN](https://proton.me/) — Free, Swiss-backed, privacy-first VPN and encrypted mail/files
 - [uBlock Origin Lite](https://apps.apple.com/app/ublock-origin-lite/id6745342698) — Safari ad/tracker block extension
 - [Vivaldi](https://vivaldi.com/) — European browser, privacy and customizable
+- Safari - Safe, integrated, fast, looks good when customized
 
 ## Productivity
 
-- [Latest](https://github.com/mangerlahn/Latest) — Non-App Store app updater
 - [LaunchOS](https://launchosapp.com) — The removed app launchpad that Spotlight replaced
 - [Nightshift](https://yep.github.io/Nightshift/) — Safari dark mode extension
-- [Numi](https://numi.app/) — Simple calculator
 - [PDFgear: PDF Editor & Reader](https://www.pdfgear.com/) — PDF editor, iOS too
 - [Pixen](https://pixenapp.com/) — Pixel art editor
-- [Raycast](https://www.raycast.com/) — Spotlight replacement
 - [SuperWhisper](https://superwhisper.com/) — Dictation replacement with better local AI and faster
 
 ## Utility
@@ -44,7 +47,7 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) — App remover that gets all left-behind files
 - [ProNotes](https://www.pronotes.app) — Apple Notes upgrade for formatting and more
 - [Stats](https://github.com/exelban/stats) — RAM, GPU, CPU, heat, and more monitor
-- [SuperCorners](https://github.com/daniyalmaster693/SuperCorners) — Better Mac hot corners
+- [SuperCorners](https://github.com/daniyalmaster693/SuperCorners) — Better Mac hot corners (I use with LaunchOS)
 - [Thaw](https://github.com/stonerl/Thaw) — Menu bar item hider
 - [Upscayl](https://upscayl.org/) — Local AI image upscaler
 - [VLC](https://www.videolan.org/vlc/) — Media player
@@ -60,13 +63,13 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 
 ## AI
 
-- [ChatGPT](https://chatgpt.com/) — Codex free; great for coding custom utils and more
-- [Claude](https://claude.ai/) — Great for research and small app coding
-- [Perplexity](https://www.perplexity.ai/) — Up-to-date for quick questions
-- [Ollama](https://ollama.com/) — Local AI
-- [MLX CLI/Python](https://github.com/ml-explore/mlx) — Better local AI
+- [ChatGPT](https://chatgpt.com/) — Image work
+- [Claude](https://claude.ai/) — Great for research, small app coding, & and debugging my code.
+- [Perplexity](https://www.perplexity.ai/) — Up-to-date for quick questions and great mac integration
+- [oMLX](https://omlx.ai) — Better local AI for mac
 
 ## Gaming
 
 - [CKAN](https://github.com/KSP-CKAN/CKAN) — Kerbal Space Program mod manager
 - [Nvidia GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) — Free cloud gaming if you own the game
+- [Whisky](https://github.com/frankea/Whisky) - To play GoT Kingsroad
