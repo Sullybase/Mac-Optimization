@@ -34,6 +34,7 @@ This is a curated selection of Mac apps. All are free, and most are open source 
 - [Nightshift](https://yep.github.io/Nightshift/) — Safari dark mode extension
 - [PDFgear: PDF Editor & Reader](https://www.pdfgear.com/) — PDF editor, iOS too
 - [Pixen](https://pixenapp.com/) — Pixel art editor
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [SuperWhisper](https://superwhisper.com/) — Dictation replacement with better local AI and faster
 
 ## Utility
